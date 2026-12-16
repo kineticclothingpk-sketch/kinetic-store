@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="description" content="KINETIC — Move Different. Premium streetwear from Pakistan." />
+  <title>KINETIC® — Move Different</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">FREE SHIPPING ON ORDERS OVER Rs. 8,000 — COMING SOON</div>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="Kinetic home">KINETIC<span>®</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop" data-filter-link="all">SHOP ALL</a>
+      <a href="#shop" data-filter-link="men">MEN</a>
+      <a href="#shop" data-filter-link="women">WOMEN</a>
+      <a href="#story">OUR STORY</a>
+    </nav>
+    <button class="cart-trigger" id="cartOpen" aria-label="Open shopping bag">BAG <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE FIRST DROP / 001</p>
+        <h1>MOVE<br><span>DIFFERENT.</span></h1>
+        <p class="hero-description">Streetwear for those who make their own lane. No rules. No uniform. Just movement.</p>
+        <a class="button button-light" href="#shop">EXPLORE THE DROP <span>↗</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Monochrome streetwear editorial image">
+        <div class="hero-art-label">KINETIC / 001<br>PAKISTAN</div>
+        <div class="hero-art-bottom">BUILT TO<br>STAND OUT.</div>
+      </div>
+      <div class="hero-index">01 — 03</div>
+    </section>
+
+    <section class="ticker" aria-label="Brand statement">
+      <div>OWN YOUR PACE <span>✳</span> MOVE DIFFERENT <span>✳</span> OWN YOUR PACE <span>✳</span> MOVE DIFFERENT <span>✳</span></div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR FIT</p><h2>THE COLLECTION<span>.</span></h2></div>
+        <p class="section-note">A first look at the KINETIC essentials.<br>More pieces coming soon.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter products">
+        <button class="filter-btn active" data-filter="all">ALL PIECES</button>
+        <button class="filter-btn" data-filter="men">MEN</button>
+        <button class="filter-btn" data-filter="women">WOMEN</button>
+        <button class="filter-btn" data-filter="unisex">UNISEX</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="manifesto" id="story">
+      <div class="manifesto-top"><p class="eyebrow">WHO WE ARE</p><p class="manifesto-number">K / 001</p></div>
+      <h2>NOT HERE TO<br>FIT IN. HERE TO<br><span>MOVE FORWARD.</span></h2>
+      <div class="manifesto-bottom">
+        <p>KINETIC is a streetwear concept built around individuality, confidence and constant motion. Wear what moves you.</p>
+        <span>EST. 2026 — PAKISTAN</span>
+      </div>
+    </section>
+
+    <section class="newsletter section-wrap">
+      <p class="eyebrow">STAY IN MOTION</p>
+      <h2>FIRST TO KNOW.<br>FIRST TO WEAR.</h2>
+      <p>Follow the journey and be first to hear about new drops.</p>
+      <a class="button button-dark" href="https://www.instagram.com/" target="_blank" rel="noreferrer">FOLLOW KINETIC ON INSTAGRAM ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="wordmark footer-logo" href="#">KINETIC<span>®</span></a>
+    <p>MOVE DIFFERENT. © 2026 KINETIC.</p>
+    <a href="mailto:hello@kinetic.example">CONTACT</a>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart-head"><h2>YOUR BAG <span id="drawerCount">(0)</span></h2><button id="cartClose" aria-label="Close bag">✕</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Your bag is waiting for something good.</p></div>
+    <div class="cart-bottom">
+      <div class="subtotal"><span>SUBTOTAL</span><strong id="subtotal">Rs. 0</strong></div>
+      <p class="cart-small">Delivery charges, if any, are confirmed when your order is placed.</p>
+      <button class="button button-dark checkout-btn" id="checkoutBtn">CONTINUE TO ORDER ↗</button>
+    </div>
+  </aside>
+
+  <dialog class="checkout-dialog" id="checkoutDialog">
+    <form id="checkoutForm" method="dialog">
+      <div class="dialog-head"><p class="eyebrow">ALMOST YOURS</p><button type="button" id="checkoutClose" aria-label="Close checkout">✕</button></div>
+      <h2>ORDER DETAILS<span>.</span></h2>
+      <p class="dialog-intro">Enter your details. Your order will be prepared as a WhatsApp message.</p>
+      <label>FULL NAME<input name="name" required placeholder="Your name"></label>
+      <label>PHONE NUMBER<input name="phone" required type="tel" placeholder="03XX XXXXXXX"></label>
+      <label>DELIVERY ADDRESS<textarea name="address" required rows="3" placeholder="House, street, city"></textarea></label>
+      <label>PAYMENT METHOD<select name="payment"><option>Cash on delivery (confirm availability)</option><option>Bank transfer (arrange manually)</option></select></label>
+      <div class="dialog-total"><span>ORDER TOTAL</span><strong id="checkoutTotal">Rs. 0</strong></div>
+      <button class="button button-dark checkout-btn" type="submit">PREPARE WHATSAPP ORDER ↗</button>
+      <p class="form-note">Demo store: no payment is taken on this website. Orders are not confirmed until you contact the store.</p>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
